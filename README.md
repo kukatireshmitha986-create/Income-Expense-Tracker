@@ -21,7 +21,8 @@ https://github.com/kukatireshmitha986-create/Income-Expense-Tracker
 
 ## Dashboard Preview
 
-<!-- Insert your dashboard screenshot here using GitHub's image upload feature. -->
+<img width="925" height="506" alt="dashboard" src="https://github.com/user-attachments/assets/2e5dc48f-9b75-4456-bcb8-0d2df0a55532" />
+
 
 ---
 
